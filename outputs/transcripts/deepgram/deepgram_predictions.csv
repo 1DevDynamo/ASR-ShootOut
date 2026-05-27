@@ -1,0 +1,89 @@
+audio_id,model,language,status,prediction_raw,prediction_normalized,latency_sec
+844424930510740-22-f,deepgram,hi,empty_transcript,,,0.347
+AUDIO_033_claps_kannada,deepgram,kn,ok,काला दिन के लिए आलू की gas सेन महीने नुद तिली दादर और सेन अमली के दो तीन आहार से थोड़ी सी सुमन आदि से गाड़ो,kala dina ke lie alu ki gas sena mahine nuda tili dadara aura sena amali ke do tina ahara se thodi si sumana adi se gado,0.348
+AUDIO_032_street_hindi,deepgram,hi,ok,महात्मा ने अपने गजनी में स्थित भाई गियास उददीन से राम मशविरा लेने के लिए समय लिया,mahatma ne apane gajani mem sthita bhai giyasa udadina se rama mashavira lene ke lie samaya liya,0.435
+AUDIO_031_mixed_hindi,deepgram,hi,ok,मेरठ प्रशासन ने चरण सिंह को देखते ही गोली मारने का आदेश दे रखा था,meratha prashasana ne charana simha ko dekhate hi goli marane ka adesha de rakha tha,0.462
+AUDIO_034_frog_kannada,deepgram,kn,empty_transcript,,,1.373
+AUDIO_035_watertap_kannada,deepgram,kn,empty_transcript,,,1.507
+AUDIO_036_hen_hindi,deepgram,hi,ok,विंटर vacation स्कूलों में अब तो शैक्षणिक सत्र समाप्त होने जा रहा है,vimtara vacation skulom mem aba to shaikshanika satra samapta hone ja raha hai,0.833
+AUDIO_003_bellandur_clean_hindi.ogg,deepgram,hi,ok,हां भाई मैं बेलांधुर side ही रहता हूं तेरे को गलतफहमी हो रही है वैसे तू कहां पर रहता,ham bhai maim belamdhura side hi rahata hum tere ko galataphahami ho rahi hai vaise tu kaham para rahata,2.188
+AUDIO_001_whitefield_clean_hindi,deepgram,hi,ok,whitefield हां हां हां देखा है मैंने देखा है actually वह क्या मेरे flat के पास में ही शायद,whitefield ham ham ham dekha hai maimne dekha hai actually vaha kya mere flat ke pasa mem hi shayada,1.022
+AUDIO_002_indiranagar_clean_hindi,deepgram,hi,ok,नहीं भई पहले वहां रहते था मैं हां यार वहीं पर फिर मैंने अभी recently इन्द्रनगर shoot करा,nahim bhai pahale vaham rahate tha maim ham yara vahim para phira maimne abhi recently indranagara shoot kara,0.535
+AUDIO_005_rajajinagar_clean_hindi,deepgram,hi,ok,भाई तू वैसे काम कहां करता है यार मतलब तुम पहले जैसे कि राजाजी नगर करता था तो अभी तेरी location क्या है काम करने की,bhai tu vaise kama kaham karata hai yara matalaba tuma pahale jaise ki rajaji nagara karata tha to abhi teri location kya hai kama karane ki,1.347
+AUDIO_004_hsrlayout_clean_kannada,deepgram,kn,http_error_400,,,0.366
+AUDIO_003_bellandur_clean_hindi,deepgram,hi,ok,हां भाई मैं बेलांधुर side ही रहता हूं तेरे को गलतफहमी हो रही है वैसे तू कहां पर रहता,ham bhai maim belamdhura side hi rahata hum tere ko galataphahami ho rahi hai vaise tu kaham para rahata,0.783
+AUDIO_006_yelahanka_fan_hindi,deepgram,hi,empty_transcript,,,0.184
+AUDIO_008_silkboard_fan_hindi,deepgram,hi,ok,अरे मैं traffic पर फ़ंस गया हूं ना अरे तभी अपने शरीर booth में कम से कम एक घंटा लगेगा,are maim traffic para famsa gaya hum na are tabhi apane sharira booth mem kama se kama eka ghamta lagega,0.506
+AUDIO_007_krpuram_fan_hindi,deepgram,hi,ok,hello हां हां अरे मैं यार तुरंत side देता हूं अरे यह आप ही रहो,hello ham ham are maim yara turamta side deta hum are yaha apa hi raho,0.575
+AUDIO_009_banashankari_fan_hindi,deepgram,hi,ok,नहीं भाई,nahim bhai,1.999
+AUDIO_010_marathahalli_fan_hindi,deepgram,hi,ok,अरे नहीं नहीं वहां पर जाना है अपन मराता है नहीं चलते हां अच्छा view भी रहेगा और सब सही रहेगा तो अपन नहीं चलता,are nahim nahim vaham para jana hai apana marata hai nahim chalate ham achcha view bhi rahega aura saba sahi rahega to apana nahim chalata,0.418
+AUDIO_015_electroniccity_street_hinglish,deepgram,hi,ok,hello मैंने सुना है कि आप electricity daily ही commute करते हैं,hello maimne suna hai ki apa electricity daily hi commute karate haim,0.301
+AUDIO_014_hebbal_street_hindi,deepgram,hi,ok,मैं पुछ रहा था कि देखो कि जो है वह हरबीसाड़ी की कहां पर है,maim pucha raha tha ki dekho ki jo hai vaha harabisadi ki kaham para hai,0.428
+AUDIO_013_sarjapur_street_hindi,deepgram,hi,ok,hello हां भैया papa हो आप मैं कब से यहीं खड़ा हूं यह सरज school के यहां पर कितने रहे हो आप,hello ham bhaiya papa ho apa maim kaba se yahim khada hum yaha saraja school ke yaham para kitane rahe ho apa,0.431
+AUDIO_012_majestic_street_hindi,deepgram,hi,ok,hello हां मैं वैष्णवी हूं और अभी शायद electronicsity है अभी मैं किसी को खुश नहीं है,hello ham maim vaishnavi hum aura abhi shayada electronicsity hai abhi maim kisi ko khusha nahim hai,1.175
+AUDIO_011_peenya_street_hindi,deepgram,hi,ok,hello अरे मैं कह रहा हूं कि मुझे कल यह सारे school से दुनिया तक जाना था तो कोई ठीक है जा रहा हूं,hello are maim kaha raha hum ki mujhe kala yaha sare school se duniya taka jana tha to koi thika hai ja raha hum,4.375
+AUDIO_016_kothanurdinne_crowd_hindi,deepgram,hi,ok,अरे भाई जल्दी आ रहा है यार बहुत late हो रहा है हां यहीं पर कुछ दिनों ही दिन है कुछ दिनों ही दिन में कुछ दिनों ही दिन में हां हां यहां पर,are bhai jaldi a raha hai yara bahuta late ho raha hai ham yahim para kucha dinom hi dina hai kucha dinom hi dina mem kucha dinom hi dina mem ham ham yaham para,0.555
+AUDIO_017_bommanahalli_crowd_hindi,deepgram,hi,ok,भाई मैं नहाने देता हूं मेरा मैं यह change कर लिया यह तो delivery नहीं है अपने यहां पर दो में आहा जी से हां हां दो में आहा जी से,bhai maim nahane deta hum mera maim yaha change kara liya yaha to delivery nahim hai apane yaham para do mem aha ji se ham ham do mem aha ji se,3.192
+AUDIO_018_btmlayout_crowd_hindi,deepgram,hi,ok,अरे नहीं नहीं मैंने ना shift कर लिया है अरे मैंने shift कर लिया है shift अपने यहां btm layout पर हां हां btm layout,are nahim nahim maimne na shift kara liya hai are maimne shift kara liya hai shift apane yaham btm layout para ham ham btm layout,1.269
+AUDIO_019_yeshwanthpur_crowd_hindi,deepgram,hi,ok,हां हां मैं रोशन pool ही देता हूं और यहां पर,ham ham maim roshana pool hi deta hum aura yaham para,0.641
+AUDIO_029_jayanagar_phone_hindi,deepgram,hi,ok,नहीं नहीं यह train giana में नहीं है यही train उसके पास registration तक ही रुक जाती है,nahim nahim yaha train giana mem nahim hai yahi train usake pasa registration taka hi ruka jati hai,1.211
+AUDIO_020_thalaghattapura_crowd_hindi,deepgram,hi,ok,हां भई अच्छा लगा था मेरे को मैं भी गया था खाला का का पूरा हां खाला का का पूरा side तो अच्छा था,ham bhai achcha laga tha mere ko maim bhi gaya tha khala ka ka pura ham khala ka ka pura side to achcha tha,3.387
+AUDIO_026_chikkabanavara_phone_hindi,deepgram,hi,ok,hello मैं कह रहा था कि इसको चिपका बनवाना से हटा दो जो कि थोड़ा fast पड़ेगा यहां से,hello maim kaha raha tha ki isako chipaka banavana se hata do jo ki thoda fast padega yaham se,0.362
+AUDIO_027_hesaraghatta_phone_hindi,deepgram,hi,ok,हां वहां से left लो और फिर equal left लेगा तो असर घाट आ जाएगा और वहां से क्यों है कि pick कर लेना,ham vaham se left lo aura phira equal left lega to asara ghata a jaega aura vaham se kyom hai ki pick kara lena,0.672
+AUDIO_030_koramangala_phone_hindi,deepgram,hi,ok,कहां पर जाना है कैसे पूरा,kaham para jana hai kaise pura,0.669
+AUDIO_031_NAN_mixed_hindi,deepgram,hi,ok,मेरठ प्रशासन ने चरण सिंह को देखते ही गोली मारने का आदेश दे रखा था,meratha prashasana ne charana simha ko dekhate hi goli marane ka adesha de rakha tha,0.335
+AUDIO_035_NAN_watertap_kannada,deepgram,kn,http_error_400,,,0.131
+AUDIO_028_byatarayanapura_phone_hindi,deepgram,hi,ok,yeah you should come and visit यातरनापुरा हां मेरे घर के बहुत पास में है वह तो अरे गांव का नाम है मेरे बिहार रियानपुरा,yeah you should come and visit yataranapura ham mere ghara ke bahuta pasa mem hai vaha to are gamva ka nama hai mere bihara riyanapura,1.374
+AUDIO_036_NAN_hen_hindi,deepgram,hi,ok,विंटर vacation स्कूलों में अब तो शैक्षणिक सत्र समाप्त होने जा रहा है,vimtara vacation skulom mem aba to shaikshanika satra samapta hone ja raha hai,0.338
+AUDIO_034_NAN_frog_kannada,deepgram,kn,http_error_400,,,0.114
+AUDIO_033_NAN_claps_kannada,deepgram,kn,http_error_400,,,0.133
+AUDIO_032_NAN_street_hindi,deepgram,hi,ok,महात्मा ने अपने गजनी में स्थित भाई गियास उददीन से राम मशविरा लेने के लिए समय लिया,mahatma ne apane gajani mem sthita bhai giyasa udadina se rama mashavira lene ke lie samaya liya,0.689
+AUDIO_021_rajeshwarinagar_rushed_hindi.orgg,deepgram,hi,ok,hello हान भाई जल्दी जल्दी ए जाए यार आज लगती है थोड़ा जल्दी ए जा हान हान अरे नहीं भाभी देता हूं आजकल मैं यार राजेश्वरी नगर देता हूं तो जल्दी ए जा,hello hana bhai jaldi jaldi e jae yara aja lagati hai thoda jaldi e ja hana hana are nahim bhabhi deta hum ajakala maim yara rajeshvari nagara deta hum to jaldi e ja,1.547
+AUDIO_022_doddanekundi_rsuhed_hindi,deepgram,hi,ok,अरे हां यार जल्दी बोल जा time नहीं बराबर बोल अरे battery जाने में यहां जल्दी बोल जा क्या नाम बोला दुडाने कुण्डी हां दुडाने कुण्डी ठीक है,are ham yara jaldi bola ja time nahim barabara bola are battery jane mem yaham jaldi bola ja kya nama bola dudane kundi ham dudane kundi thika hai,0.913
+AUDIO_023_kadugondanahalli_rushed_hindi,deepgram,hi,ok,कद्दू गुंद नहा ली अजब कद्दू गुंद नहाली अरे हां हां यही अरे जल्दी आए हर भई यार,kaddu gumda naha li ajaba kaddu gumda nahali are ham ham yahi are jaldi ae hara bhai yara,0.88
+AUDIO_024_thanisandra_rushed_hindi,deepgram,hi,ok,अरे मैं असली आने लग गया हूं ठाणे संतरा हां हां हां उसके पास में ही ठाणे संतरा,are maim asali ane laga gaya hum thane samtara ham ham ham usake pasa mem hi thane samtara,0.334
+AUDIO_025_kengeriupanagara_rushed_hindi,deepgram,hi,ok,केंद्रीय उपंगनारा आजा आज ले जा केंगनरी उपंगनारा हां हां ठीक है ठीक है,kemdriya upamganara aja aja le ja kemganari upamganara ham ham thika hai thika hai,1.145
+844424930510740-22-f_telephony,deepgram,hi,empty_transcript,,,1.476
+AUDIO_003_bellandur_clean_hindi_telephony,deepgram,hi,ok,हां भाई मैं पहले id देता हूं,ham bhai maim pahale id deta hum,0.425
+AUDIO_032_street_hindi_telephony,deepgram,hi,ok,महात्मा अपने घर में स्थित भाई कियास उत्तरदेव तेरााल मशविरा लेने के लिए समझ लिया,mahatma apane ghara mem sthita bhai kiyasa uttaradeva teraala mashavira lene ke lie samajha liya,2.432
+AUDIO_033_claps_kannada_telephony,deepgram,kn,empty_transcript,,,0.528
+AUDIO_031_mixed_hindi_telephony,deepgram,hi,ok,मेरठ प्रशासन ने शरद सिंह को देखते गोली मारने का आदेश दे रखा था,meratha prashasana ne sharada simha ko dekhate goli marane ka adesha de rakha tha,1.387
+AUDIO_034_frog_kannada_telephony,deepgram,kn,empty_transcript,,,0.694
+AUDIO_036_hen_hindi_telephony,deepgram,hi,ok,winter vacation schoolओं में अब तो शैक्षणिक सत्र समाप्त होने जा रहा है,winter vacation schoolom mem aba to shaikshanika satra samapta hone ja raha hai,1.918
+AUDIO_035_watertap_kannada_telephony,deepgram,kn,empty_transcript,,,0.275
+AUDIO_003_bellandur_clean_hindi.ogg_telephony,deepgram,hi,ok,हां भाई मैं penalty शायरी देता हूं जो गलत नहीं होती है वैसे तू कहां पर देता,ham bhai maim penalty shayari deta hum jo galata nahim hoti hai vaise tu kaham para deta,10.76
+AUDIO_001_whitefield_clean_hindi_telephony,deepgram,hi,ok,white की हां हां हां देखा है मैंने देखा है actually वह क्या मेरे बैठकर पास में ही है शायद,white ki ham ham ham dekha hai maimne dekha hai actually vaha kya mere baithakara pasa mem hi hai shayada,1.086
+AUDIO_002_indiranagar_clean_hindi_telephony,deepgram,hi,ok,नहीं भाई पहले हमारे तो खाना है हां यार वहीं पर फिर मैंने अभी recently india में shift करा,nahim bhai pahale hamare to khana hai ham yara vahim para phira maimne abhi recently india mem shift kara,0.635
+AUDIO_005_rajajinagar_clean_hindi_telephony,deepgram,hi,ok,भाई तू वैसे काम का करता है यार मतलब तू पहले जैसे कि राजा जी नगर करता था तो अभी location क्या है काम करने की,bhai tu vaise kama ka karata hai yara matalaba tu pahale jaise ki raja ji nagara karata tha to abhi location kya hai kama karane ki,0.312
+AUDIO_004_hsrlayout_clean_kannada_telephony,deepgram,kn,empty_transcript,,,4.198
+AUDIO_008_silkboard_fan_hindi_telephony,deepgram,hi,empty_transcript,,,1.23
+AUDIO_006_yelahanka_fan_hindi_telephony,deepgram,hi,empty_transcript,,,1.118
+AUDIO_007_krpuram_fan_hindi_telephony,deepgram,hi,empty_transcript,,,5.107
+AUDIO_009_banashankari_fan_hindi_telephony,deepgram,hi,empty_transcript,,,0.457
+AUDIO_015_electroniccity_street_hinglish_telephony,deepgram,hi,ok,hello मैंने सुना है कि आप electronically daily ही compute करते हैं,hello maimne suna hai ki apa electronically daily hi compute karate haim,1.076
+AUDIO_010_marathahalli_fan_hindi_telephony,deepgram,hi,ok,अरे नहीं नहीं मान कर जाना है,are nahim nahim mana kara jana hai,0.419
+AUDIO_014_hebbal_street_hindi_telephony,deepgram,hi,ok,मैं पुछ रहा था कि जो है वह highway की कहां पर है,maim pucha raha tha ki jo hai vaha highway ki kaham para hai,1.147
+AUDIO_012_majestic_street_hindi_telephony,deepgram,hi,ok,hello हां मैं रजनी हूं और अभी शायद electronics भी है अभी logistic बोलता है,hello ham maim rajani hum aura abhi shayada electronics bhi hai abhi logistic bolata hai,1.772
+AUDIO_013_sarjapur_street_hindi_telephony,deepgram,hi,ok,hello हां भैया कहां पर हो आप मैं गप्पे नहीं खड़ा हूं यह सड़क school के यहां पर sun रहे हो आप,hello ham bhaiya kaham para ho apa maim gappe nahim khada hum yaha sadaka school ke yaham para sun rahe ho apa,2.59
+AUDIO_011_peenya_street_hindi_telephony,deepgram,hi,ok,hello अरे मैं कह रहा हूं कि मुझे कल तक जाना था तो मैं जा रहा हूं,hello are maim kaha raha hum ki mujhe kala taka jana tha to maim ja raha hum,0.864
+AUDIO_016_kothanurdinne_crowd_hindi_telephony,deepgram,hi,ok,अरे भाई जल्दी आ गया था यार बहुत late हो रहा हां हां,are bhai jaldi a gaya tha yara bahuta late ho raha ham ham,1.132
+AUDIO_017_bommanahalli_crowd_hindi_telephony,deepgram,hi,empty_transcript,,,0.49
+AUDIO_018_btmlayout_crowd_hindi_telephony,deepgram,hi,ok,अरे नहीं नहीं मैंने ना shift कर दिया अरे मैंने shift कर दिया है shift अपने आप btm layout पर हां हां btm layout,are nahim nahim maimne na shift kara diya are maimne shift kara diya hai shift apane apa btm layout para ham ham btm layout,0.452
+AUDIO_019_yeshwanthpur_crowd_hindi_telephony,deepgram,hi,empty_transcript,,,1.256
+AUDIO_029_jayanagar_phone_hindi_telephony,deepgram,hi,empty_transcript,,,0.834
+AUDIO_020_thalaghattapura_crowd_hindi_telephony,deepgram,hi,ok,हां मुझे अच्छा लगा था हमको मैं भी गया था अच्छा लगा था पूरा हां थोड़ा सा बड़ा पूरा side तो अच्छा था,ham mujhe achcha laga tha hamako maim bhi gaya tha achcha laga tha pura ham thoda sa bada pura side to achcha tha,0.6
+AUDIO_026_chikkabanavara_phone_hindi_telephony,deepgram,hi,empty_transcript,,,1.75
+AUDIO_027_hesaraghatta_phone_hindi_telephony,deepgram,hi,empty_transcript,,,0.387
+AUDIO_031_NAN_mixed_hindi_telephony,deepgram,hi,ok,मेरठ प्रशासन ने शरद सिंह को देखते गोली मारने का आदेश दे रखा था,meratha prashasana ne sharada simha ko dekhate goli marane ka adesha de rakha tha,0.339
+AUDIO_030_koramangala_phone_hindi_telephony,deepgram,hi,empty_transcript,,,3.385
+AUDIO_035_NAN_watertap_kannada_telephony,deepgram,kn,empty_transcript,,,0.28
+AUDIO_036_NAN_hen_hindi_telephony,deepgram,hi,ok,winter vacation schoolओं में अब तो शैक्षणिक सत्र समाप्त होने जा रहा है,winter vacation schoolom mem aba to shaikshanika satra samapta hone ja raha hai,0.379
+AUDIO_028_byatarayanapura_phone_hindi_telephony,deepgram,hi,empty_transcript,,,2.682
+AUDIO_034_NAN_frog_kannada_telephony,deepgram,kn,empty_transcript,,,0.258
+AUDIO_033_NAN_claps_kannada_telephony,deepgram,kn,empty_transcript,,,0.517
+AUDIO_032_NAN_street_hindi_telephony,deepgram,hi,ok,महात्मा अपने घर में स्थित भाई कियासुद्दीन तेल राय मशविरा लेने के लिए समझ लिया,mahatma apane ghara mem sthita bhai kiyasuddina tela raya mashavira lene ke lie samajha liya,2.0
+AUDIO_021_rajeshwarinagar_rushed_hindi.orgg_telephony,deepgram,hi,ok,hello हां भाई हां हां अरे मैं मान लेता हूं तो जल्दी आ जा,hello ham bhai ham ham are maim mana leta hum to jaldi a ja,4.578
+AUDIO_022_doddanekundi_rsuhed_hindi_telephony,deepgram,hi,ok,अरे हां यार जल्दी बोल जाता है अरे बैठिए अपना यहां पर भी बोल दिया क्या नाम बोले हां पुराने कोई नहीं ठीक है,are ham yara jaldi bola jata hai are baithie apana yaham para bhi bola diya kya nama bole ham purane koi nahim thika hai,0.319
+AUDIO_023_kadugondanahalli_rushed_hindi_telephony,deepgram,hi,empty_transcript,,,0.509
+AUDIO_024_thanisandra_rushed_hindi_telephony,deepgram,hi,empty_transcript,,,1.039
+AUDIO_025_kengeriupanagara_rushed_hindi_telephony,deepgram,hi,empty_transcript,,,0.298

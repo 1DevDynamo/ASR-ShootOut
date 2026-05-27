@@ -1,0 +1,38 @@
+# Core
+numpy
+pandas
+scipy
+
+# Audio Processing
+librosa
+soundfile
+pydub
+ffmpeg-python
+torchaudio
+
+# Deep Learning
+torch
+transformers
+accelerate
+sentencepiece
+
+# ASR APIs
+deepgram-sdk
+sarvamai
+
+# Evaluation
+jiwer
+rapidfuzz
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebook
+jupyter
+notebook
+ipywidgets
+tqdm
+
+# Utilities
+python-dotenv

@@ -1,0 +1,5 @@
+Entity preservation degraded more sharply than WER under telephony conditions.
+Code-switching caused disproportionate failures in Indic-focused ASR systems.
+Some systems maintained acceptable WER while silently corrupting locality entities.
+Latency-efficient cloud APIs were often more robust to noisy conversational speech.
+Long multi-word Indian locality names emerged as a universal ASR weakness.
