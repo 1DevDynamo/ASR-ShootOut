@@ -77,13 +77,13 @@ Sarvam's English translation layer maps phonetically similar locality names onto
 
 | Dimension | Deepgram | IndicConformer | Sarvam | Whisper |
 |---|---|---|---|---|
-| Streaming / real-time | ✅ | ❌ | ❌ | ❌ |
-| First-byte latency | ~200ms | ~2s (batch) | ~2s (batch) | ~4s+ (batch) |
-| Kannada support | ❌ hard fail | ✅ | ✅ | ⚠ wrong script |
-| Self-hostable | ❌ | ✅ | ❌ | ✅ |
+| Streaming / real-time | ✅ true streaming|  ❌ chunked | ✅ true streaming | ❌ chunked |
+| First-byte latency | ~200ms | ~2s/chunk | ~150ms/chunk | ~2s/chunk |
+| Kannada support | ❌ hard fail | ✅ | ✅ | ⚠ variable quality |
+| Self-hostable | ✅ | ✅ | ❌ | ✅ |
 | Post-processable output | ✅ | ✅ | ❌ | ✅ |
 | Entity safety | Low | Medium | **Dangerous** | Medium |
-| Cost at 10K calls/day | ~$390/day | ~$15/day (GPU) | ~$450/day | ~$15/day (GPU) |
+| Cost at 10K 2 min calls | ~$118 | Infracost | ~$120 | ~$120(batch)/$340(Realtime)|
 
 At scale, self-hosted IndicConformer costs roughly 25× less than Deepgram with comparable entity accuracy — the break-even point is around 2,000 calls/day. Whisper is batch-only and viable only for post-call async workflows.
 
